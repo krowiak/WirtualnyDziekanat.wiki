@@ -1,0 +1,1 @@
+![Wymagania projektu](https://github.com/krowiak/WirtualnyDziekanat/blob/master/__wymagania/wymagania.jpg)
